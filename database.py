@@ -124,5 +124,5 @@ def init_db(db_path: Path = DB_PATH) -> None:
                 )
 
         conn.commit()
-    def seed_universities():
+def seed_universities():
     init_db()
