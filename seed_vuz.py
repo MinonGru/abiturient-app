@@ -20,7 +20,7 @@ SPECIALTIES_SEED = [
     ("РТУ МИРЭА", "09.03.04", "Программная инженерия", 200, 258),
 ]
 
-]
+
 
 
 def _ensure_specialty_columns(cursor) -> set[str]:
